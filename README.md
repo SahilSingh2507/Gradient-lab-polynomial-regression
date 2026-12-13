@@ -171,11 +171,10 @@ The application opens by default at `http://localhost:8501`.
 ---
 
 ## Screenshots
-
-> Add captured UI screenshots under `docs/screenshots/` when publishing your portfolio repository:
-> - `docs/screenshots/gd_studio_3d_surface.png` — Gradient Descent Studio with 3D cost surface & trajectory
-> - `docs/screenshots/polynomial_playground.png` — Degree 1–10 Polynomial Regression Playground & bias-variance curve
-> - `docs/screenshots/optimizer_comparison.png` — Multi-optimizer convergence overlay & benchmark table
+![Uploading image.png…]()
+![Uploading image.png…]()
+![Uploading image.png…]()
+![Uploading image.png…]()
 
 ---
 
